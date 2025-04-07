@@ -1,4 +1,5 @@
-開発メモ：Intelij Ideaのショートカット
-ライブラリの追加方法  
-dependenciesにカーソルをあてて alt + insert
+開発メモ：Intelij Ideaのショートカット  
+* dependenciesにカーソルをあてて alt + insertでライブラリ追加
+* ctrl + N でファイル検索
+
 
