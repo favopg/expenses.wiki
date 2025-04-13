@@ -2,6 +2,7 @@
 * dependenciesにカーソルをあてて alt + insertでライブラリ追加
 * ctrl + N でファイル検索
 * ctrl + alt + Oでインポート文整理
+* shift2回押しでファイル検索等
 
 
 ```mermaid
