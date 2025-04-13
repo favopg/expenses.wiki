@@ -1,6 +1,7 @@
 開発メモ：Intelij Ideaのショートカット  
 * dependenciesにカーソルをあてて alt + insertでライブラリ追加
 * ctrl + N でファイル検索
+* ctrl + alt + Oでインポート文整理
 
 
 ```mermaid
